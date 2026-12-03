@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="katalog.css?v=202612031100">
+  <link rel="stylesheet" href="katalog.css?v=202612031400">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"EIGER Store A. Yani Kartasura","brand":{"@type":"Brand","name":"EIGER"},"url":"https://eigerkartasura.github.io/","image":"https://eigerkartasura.github.io/og-katalog.jpg","telephone":"+62-811-2002-2574","address":{"@type":"PostalAddress","streetAddress":"Jl. A. Yani Km 7, Banaran, Pabelan","addressLocality":"Kartasura","addressRegion":"Jawa Tengah","addressCountry":"ID"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:30","closes":"21:45"}],"hasMap":"https://www.google.com/maps/search/?api=1&query=EIGER%20STORE%20A.YANI%20KARTASURA%20SUKOHARJO&query_place_id=ChIJ6bf1AHkVei4RSA6CwOUUCqA"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Venture Laptop Sleeve 1.0", "sku": "910010352", "brand": {"@type": "Brand", "name": "EIGER"}, "url": "https://eigerkartasura.github.io/p/910010352/", "category": "CASES", "image": ["https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/226135c728e05524c92cb96a62cca70c.webp", "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/eb7547d0cece68ef4d500c478b004ded.webp", "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/d35ddf86b0f58a3c1443079be9b46a7a.webp", "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/5c99f2a8e6331113348f197dc706e2ed.webp", "https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/a824fc7e86e28f829b683cdfaba26f91.webp"], "description": "Membawa laptop saat beraktivitas jadi lebih praktis dengan Venture Laptop Sleeve 1.0. Laptop sleeve dari EIGER Mountaineering ini bisa kamu andalkan untuk menyimpan laptop agar tetap rapi, mudah diakses, dan aman saat berkegiatan sehari-hari. Tas ini dapat memuat laptop 14 inci dan tablet 10 inci. Pegangan tas ini yang dapat disesuaikan panjang pendeknya untuk mengubah tas jinjing menjadi tas tote ataupun sebaliknya sehingga membantu memudahkan mobilitas kamu saat bekerja.", "offers": {"@type": "Offer", "priceCurrency": "IDR", "price": 271200, "availability": "https://schema.org/InStoreOnly", "url": "https://eigerkartasura.github.io/p/910010352/", "seller": {"@type": "Store", "name": "EIGER Store A. Yani Kartasura"}}}</script>
 </head>
@@ -60,9 +60,12 @@
   <div class="halaman">
     <!-- beranda: banner, kategori, strip promo (disembunyikan saat mencari / menyaring) -->
     <section class="beranda" id="beranda">
-      <div class="banner" id="banner" aria-roledescription="carousel" aria-label="Promo">
-        <div class="banner-rel" id="bannerRel"></div>
-        <div class="banner-titik" id="bannerTitik"></div>
+      <div class="banner-baris">
+        <div class="banner" id="banner" aria-roledescription="carousel" aria-label="Promo">
+          <div class="banner-rel" id="bannerRel"></div>
+          <div class="banner-titik" id="bannerTitik"></div>
+        </div>
+        <aside class="banner-ubin" id="bannerUbin" aria-label="Pintasan" hidden></aside>
       </div>
       <div class="info-toko" id="infoToko">
         <span>EIGER Store A. Yani Kartasura, Sukoharjo</span>
@@ -88,6 +91,10 @@
       <section class="kotak terlaris-kotak" id="terlarisKotak" hidden>
         <div class="kotak-kepala"><h2 class="judul-tebal">PRODUK TERLARIS</h2><span class="kepala-ket">di toko, 30 hari terakhir</span></div>
         <div class="strip-rel deret" id="terlarisRel"></div>
+      </section>
+      <section class="kotak baru-kotak" id="baruKotak" hidden>
+        <div class="kotak-kepala"><h2 class="judul-tebal">BARU DI TOKO</h2><span class="kepala-ket" id="baruKet"></span><button class="lihat" type="button" id="baruSemua">Lihat semua ›</button></div>
+        <div class="strip-rel deret" id="baruRel"></div>
       </section>
       <section class="kotak populer-kotak" id="populerKotak" hidden>
         <div class="kotak-kepala"><h2>Paling banyak dilihat minggu ini</h2></div>
@@ -157,6 +164,6 @@
   </dialog>
 
   <script src="assets/config.js?v=202611131400"></script>
-  <script src="katalog.js?v=202612031100"></script>
+  <script src="katalog.js?v=202612031400"></script>
 </body>
 </html>
